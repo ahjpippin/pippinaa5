@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Daily Grind is all about coffee, from favorite drinks and brewing tips to discovering new ways to enjoy your daily cup.">
+    <title>The Daily Grind | A Coffee Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#home" class="home-link" aria-label="The Daily Grind home">
+                <img src="images/homeiconA3.png" alt="">
+            </a>
+            <input type="checkbox" id="menuToggle">
+
+            <label for="menuToggle" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="visually-hidden">Toggle navigation menu</span>
+            </label>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home">HOME</a>
+                <a href="#about">ABOUT</a>
+                <a href="#news">COFFEE GUIDE</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="welcome-section" id="home">
+            <div class="welcome-text">
+                <h1>Welcome to The Daily Grind!</h1>
+                <p>
+                    Whether you love a classic latte, an iced cappuccino, or a strong espresso, there's always something new to discover in the world of coffee.
+                </p>
+                <a href="#about" class="welcome-button">Explore Coffee</a>
+            </div>
+            <div class="welcome-image">
+                <img
+                    src="images/coffee2.jpg"
+                    alt="Latte with beautiful latte art">
+            </div>
+        </section>
+        <section class="about-section" id="about">
+            <h2>A Little About Coffee</h2>
+            <p>
+                Coffee is more than just a morning drink. It's a reason to meet up with friends. It's a little pick-me-up during a busy day. From bold espresso to creamy iced lattes, there are so many ways to enjoy it.
+            </p>
+            <p>
+                Whether you make your coffee at home, visit your favorite local coffee shop, or try something new every time, The Daily Grind is here to help you find your next favorite cup!
+            </p>
+        </section>
+        <section class="news-section" id="news">
+            <h2>What's Brewing?</h2>
+            <div class="news-container">
+                <article class="news-card">
+                    <img
+                        src="images/coffee1.jpg"
+                        alt="Espresso shot being pulled"
+                        loading="lazy">
+                    <div class="card-text">
+                        <h3>Espresso Yourself</h3>
+                        <p>
+                            Learn about popular coffee drinks and find the perfect one for your taste.
+                        </p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img
+                        src="images/coffee3.jpg"
+                        alt="Coffee beans"
+                        loading="lazy">
+                    <div class="card-text">
+                        <h3>Brew It at Home</h3>
+                        <p>
+                            Simple tips and tricks to make your homemade coffee taste amazing.
+                        </p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img
+                        src="images/coffee4.jpg"
+                        alt="Two glasses of iced coffee on a table"
+                        loading="lazy">
+                    <div class="card-text">
+                        <h3>Something Iced</h3>
+                        <p>
+                            Discover refreshing iced coffees and new drinks to try all year long.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="form-section" id="contact">
+            <h2>Let's Talk Coffee!</h2>
+            <p>
+                Tell us a little about yourself and your favorite coffee drink. We'd love to hear from you with any questions or comments!
+            </p>
+            <form action="#" method="get">
+                <label for="name">Full Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required>
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required>
+                <label for="favorite">Favorite Coffee Drink:</label>
+                <select id="favorite" name="favorite" required>
+
+                    <option value="">Choose an option</option>
+                    <option value="latte">Latte</option>
+                    <option value="iced-coffee">Iced Coffee</option>
+                    <option value="espresso">Espresso</option>
+                    <option value="cold-brew">Cold Brew</option>
+                    <option value="cappuccino">Cappuccino</option>
+                    <option value="other">Something Else</option>
+                </select>
+                <label for="message">Your Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="What's brewing in your mind?"></textarea>
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>
+            &copy; 2026 The Daily Grind. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>
